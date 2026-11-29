@@ -19,9 +19,3 @@ export const FOOTER_INSTITUTIONAL = [
   { label: 'Agendar Demostración', href: '#agendar-demo' },
   { label: 'Descargar App Android', href: '#descargar-apk' },
 ];
-
-export const FOOTER_LEGAL = [
-  { label: 'Política de Privacidad', href: '#privacidad' },
-  { label: 'Términos de Servicio', href: '#terminos' },
-  { label: 'Seguridad de Datos Escolares', href: '#seguridad-escolar' },
-];

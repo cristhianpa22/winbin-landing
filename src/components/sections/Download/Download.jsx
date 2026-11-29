@@ -1,3 +1,4 @@
+import { QRCodeSVG } from "qrcode.react";
 import styles from "./Download.module.css";
 import Container from "../../common/Container/Container";
 import Button from "../../common/Button/Button";
@@ -47,6 +48,31 @@ export default function Download() {
                 </span>
               </p>
             </div>
+          </div>
+
+          <div className={styles.qrBox}>
+            <div className={styles.qrFrame}>
+              <QRCodeSVG
+                value={SITE.webAppUrl}
+                size={200}
+                level="M"
+                marginSize={0}
+                fgColor="#0b2e1f"
+                bgColor="#ffffff"
+                title="Código QR para abrir WinBin en el navegador"
+              />
+            </div>
+            <p className={styles.qrCaption}>Escanea con tu celular</p>
+            <Button
+              href={SITE.webAppUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              variant="light"
+              size="lg"
+              icon="open_in_new"
+            >
+              Abrir WinBin Web
+            </Button>
           </div>
         </div>
       </Container>

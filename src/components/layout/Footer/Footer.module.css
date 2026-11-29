@@ -25,6 +25,26 @@
 .contact li { display: flex; align-items: center; gap: var(--space-3); }
 .contact :global(.material-symbols-rounded) { color: var(--color-lime); }
 
+.headingSpaced { margin-top: var(--space-8); }
+
+.apiLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0.55rem 1rem;
+  border: 1px solid rgba(190, 242, 100, 0.4);
+  border-radius: var(--radius-pill);
+  color: var(--color-lime);
+  font-weight: 600;
+  transition: background 0.2s, color 0.2s;
+}
+.apiLink:hover,
+.apiLink:focus-visible {
+  background: var(--color-lime);
+  color: var(--color-forest);
+}
+.apiLinkArrow { font-size: 1rem; }
+
 .bottom {
   display: flex;
   flex-direction: column;
