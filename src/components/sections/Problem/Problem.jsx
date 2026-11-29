@@ -12,7 +12,7 @@ export default function Problem() {
           id="problem-title"
           eyebrow="Diagnóstico en Aulas y Patios"
           title="¿Por qué las canecas tradicionales fallan estrepitosamente en los colegios?"
-          description="Los puntos limpios convencionales dependen de la buena voluntad pasiva en recreos caóticos. El resultado en el 90% de los planteles es el mismo: frustración y basura revuelta."
+          description="Los puntos limpios convencionales dependen de la buena voluntad en recreos llenos de movimiento y prisa. El resultado se repite en demasiados planteles: estudiantes desmotivados y residuos revueltos."
         />
         <ul className={styles.grid}>
           {PROBLEMS.map((problem) => (

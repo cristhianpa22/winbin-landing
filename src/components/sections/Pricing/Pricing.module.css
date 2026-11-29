@@ -1,5 +1,14 @@
 .section { padding-block: var(--section-y); }
-.grid { display: grid; gap: var(--space-6); grid-template-columns: 1fr; align-items: stretch; }
+.grid {
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: 1fr;
+  align-items: stretch;
+  max-width: 1000px;        
+  margin-inline: auto;      
+  padding: 0;
+  list-style: none;
+}
 .grid > li { display: flex; }
 
 .card {
@@ -65,8 +74,6 @@
 .info p { font-size: var(--fs-sm); color: var(--color-muted); }
 .infoIcon { font-size: 1.8rem; color: var(--color-primary); }
 
-@media (min-width: 720px) and (max-width: 1079px) {
+@media (min-width: 720px) {
   .grid { grid-template-columns: repeat(2, 1fr); }
-  .grid > li:nth-child(2) { order: -1; grid-column: 1 / -1; }
 }
-@media (min-width: 1080px) { .grid { grid-template-columns: repeat(3, 1fr); } }

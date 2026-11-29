@@ -19,6 +19,23 @@
 .requirements span { display: inline-flex; align-items: center; gap: 0.35rem; }
 
 
+.qrBox {
+  display: grid;
+  gap: var(--space-4);
+  justify-items: center;
+  text-align: center;
+}
+.qrFrame {
+  padding: var(--space-4);
+  background: #fff;              /* fondo blanco obligatorio para que escanee bien */
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  line-height: 0;
+}
+.qrFrame svg { display: block; width: 180px; height: 180px; }
+.qrCaption { font-size: var(--fs-sm); font-weight: 600; color: rgba(255, 255, 255, 0.85); }
+
+
 
 .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-4); margin-top: var(--space-8); }
 .stats li { display: grid; gap: 0.15rem; justify-items: center; padding: var(--space-6) var(--space-4); text-align: center; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); }
@@ -28,5 +45,6 @@
 
 @media (min-width: 900px) {
   .panel { grid-template-columns: 1.4fr 0.6fr; align-items: center; }
+   .qrFrame svg { width: 200px; height: 200px; }
   .stats { grid-template-columns: repeat(4, 1fr); }
 }

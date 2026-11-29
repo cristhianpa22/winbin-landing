@@ -1,5 +1,13 @@
 .section { padding-block: var(--section-y); background: var(--color-forest); }
-.grid { display: grid; gap: var(--space-6); grid-template-columns: 1fr; }
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-6);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
 .card {
   display: flex;
   flex-direction: column;
@@ -35,9 +43,14 @@
 .steps span { padding: 0.5rem 1rem; border-radius: var(--radius-pill); background: rgba(11, 46, 31, 0.1); }
 .arrow { display: none; }
 
-@media (min-width: 720px) { .grid { grid-template-columns: repeat(2, 1fr); } }
+.grid > li { flex: 0 0 100%; min-width: 0; }
+
+@media (min-width: 720px) {
+  .grid > li { flex-basis: calc((100% - var(--space-6)) / 2); }
+}
+
 @media (min-width: 1080px) {
-  .grid { grid-template-columns: repeat(4, 1fr); }
+  .grid > li { flex-basis: calc((100% - 3 * var(--space-6)) / 4); }
   .cycle { grid-template-columns: 1fr auto; align-items: center; }
   .steps { display: flex; flex-wrap: wrap; }
   .arrow { display: inline-block; }
